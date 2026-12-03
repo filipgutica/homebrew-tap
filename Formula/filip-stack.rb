@@ -1,8 +1,8 @@
 class FilipStack < Formula
   desc "Apply shared agent guidance and setup for Claude and Codex"
   homepage "https://github.com/filipgutica/filip-stack"
-  url "https://github.com/filipgutica/filip-stack/archive/refs/tags/cli-v1.1.0.tar.gz"
-  sha256 "e2c6bf4789c94520a544839bf07183f40dccf0e4b61f7f0d7ae2e37a8a8c585d"
+  url "https://github.com/filipgutica/filip-stack/archive/refs/tags/cli-v1.2.0.tar.gz"
+  sha256 "66a83ba78fdb6463588f6e957314c8d0585398d61baf8e59c7806f62a677ae1c"
   license "MIT"
 
   depends_on "node"
